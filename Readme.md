@@ -17,7 +17,7 @@ A responsive movie discovery web application built using **HTML, CSS, and JavaSc
 - Movie API (if applicable)
 
 ### 📸 Preview
-Live Demo: [View Movie App](YOUR_DEPLOYED_LINK)
+Live Demo: [View Movie App](https://aryanchaubey243-sketch.github.io/Movie_App/)
 
 ### 📂 Project Structure
 ```text
