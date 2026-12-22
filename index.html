@@ -1,0 +1,131 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Search</title>
+
+    <link rel="icon" type="image/png" href="./Assets/fav.png" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1 id="heading">Find your next favorite movie.</h1>
+
+      <h3 id="headng2">
+        Search movies, discover stories, and explore ratings.
+      </h3>
+
+      <div id="search-wrapper">
+        <div id="inputcontainer">
+          <span class="material-symbols-outlined">search</span>
+
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Search for a movie"
+            autocomplete="off"
+          />
+
+          <button id="btn">search</button>
+        </div>
+
+        <div id="searchdisplay">
+          <div id="displayres">
+            <template id="msearchdisplay">
+              <div class="movies">
+                <img
+                  class="saerchposter"
+                  src=""
+                  alt="Movie poster"
+                />
+
+                <div class="infos">
+                  <h3 class="SmovieName"></h3>
+                  <p class="SreleaseYear"></p>
+                </div>
+
+                <div class="disp">
+                  <p class="smin"></p>
+                  <p class="srating"></p>
+                </div>
+              </div>
+            </template>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h3 class="generetag">Action movies</h3>
+
+      <div class="movieSection">
+        <button class="leftBtn">←</button>
+
+        <div id="conatinermovie1" class="moviecontainer">
+          <template id="movie-template">
+            <div class="movieCard">
+              <img class="poster" src="" alt="Movie poster" />
+
+              <div class="movieInfo">
+                <div class="movieinfo">
+                  <h3 class="movieName"></h3>
+                  <p class="releaseYear"></p>
+                </div>
+
+                <p class="rating"></p>
+              </div>
+            </div>
+          </template>
+        </div>
+
+        <button class="rightBtn">→</button>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="generetag">Comedy movies</h3>
+
+      <div id="comedy" class="movieSection">
+        <button class="leftBtn">←</button>
+
+        <div id="conatinermovie2" class="moviecontainer"></div>
+
+        <button class="rightBtn">→</button>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="generetag">Romcom movies</h3>
+
+      <div id="romcom" class="movieSection">
+        <button class="leftBtn">←</button>
+
+        <div id="conatinermovie3" class="moviecontainer"></div>
+
+        <button class="rightBtn">→</button>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="generetag">Horror movies</h3>
+
+      <div id="Horror" class="movieSection">
+        <button class="leftBtn">←</button>
+
+        <div id="conatinermovie4" class="moviecontainer"></div>
+
+        <button class="rightBtn">→</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

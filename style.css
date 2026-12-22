@@ -1,0 +1,333 @@
+
+/* General */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #10131B;
+  color: #FFFFFF;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+#heading {
+  font-size: 40px;
+  text-align: center;
+}
+
+#headng2 {
+  font-size: 20px;
+  text-align: center;
+}
+
+/* Search wrapper */
+#search-wrapper {
+  position: relative;
+  width: 50%;
+  margin: 0 auto;
+}
+
+/* Search bar */
+#inputcontainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border: none;
+  border-radius: 4px;
+  background-color: #252936;
+}
+
+.material-symbols-outlined {
+  flex-shrink: 0;
+  margin-left: 5px;
+  font-size: 30px;
+  background-color: #252936;
+}
+
+#search-input {
+  flex: 1;
+  min-width: 0;
+  width: 80%;
+  height: 50px;
+  border: none;
+  padding-left: 10px;
+  outline: none;
+  font-size: 20px;
+  background-color: #252936;
+  color: #FFFFFF;
+}
+
+#search-input::placeholder {
+  color: #ddd4d4;
+}
+
+#btn {
+  flex-shrink: 0;
+  width: 70px;
+  height: 50px;
+  margin: 0 5px;
+  background-color: rgb(207, 164, 149);
+  color: white;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#btn:hover {
+  background-color: rgb(165, 125, 201);
+}
+
+/* Search dropdown */
+#searchdisplay {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 400px;
+  margin: 0;
+  padding: 0;
+  background-color: #ddd4d4;
+  z-index: 999;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+#displayres {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: 400px;
+  overflow-y: auto;
+  border-radius: 6px;
+}
+
+#displayres::-webkit-scrollbar {
+  display: none;
+}
+
+#displayres {
+  scrollbar-width: none;
+}
+
+/* Individual search result */
+.movies {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  width: 100%;
+  min-height: 120px;
+  height: auto;
+  padding-right: 8px;
+  border: 1px solid black;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.saerchposter {
+  display: block;
+  flex-shrink: 0;
+  width: 80px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.infos {
+  flex: 0 0 120px;
+  min-width: 0;
+  margin-left: 0;
+}
+
+.SmovieName {
+  color: #10131B;
+  font-size: 18px;
+  line-height: 1.2;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.SreleaseYear {
+  color: #10131B;
+  font-size: 15px;
+  margin: 5px 0 0;
+}
+
+.disp {
+  flex: 1;
+  min-width: 0;
+  margin-left: 0;
+}
+
+.smin,
+.srating {
+  color: #10131B;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.smin {
+  margin: 0;
+  line-height: 1.3;
+}
+
+.srating {
+  margin: 8px 0 0;
+}
+
+/* Genre headings */
+.generetag {
+  font-weight: 700;
+  color: white;
+  margin-left: 30px;
+  margin-top: 15px;
+}
+
+/* Movie sections */
+.movieSection {
+  position: relative;
+}
+
+/* Horizontal movie carousel */
+.moviecontainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 0;
+  width: 100%;
+  max-height: 600px;
+  height: 50vh;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.moviecontainer::-webkit-scrollbar {
+  display: none;
+}
+
+/* Movie cards */
+.movieCard {
+  flex-shrink: 0;
+  width: 200px;
+  height: 95%;
+  margin: 8px 4px 4px;
+  border: 2px solid black;
+  overflow: hidden;
+  background-color: #252936;
+}
+
+.poster {
+  display: block;
+  width: 100%;
+  height: 300px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+/* Movie information */
+.movieInfo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 4px 0;
+}
+
+.movieinfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.movieName {
+  color: white;
+  font-size: 18px;
+  line-height: 1.2;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.releaseYear {
+  color: white;
+  font-size: 15px;
+  margin: 5px 0 0;
+  flex-shrink: 0;
+}
+
+.rating {
+  color: white;
+  font-size: 16px;
+  margin: 4px 0;
+  flex-shrink: 0;
+}
+
+/* Carousel navigation buttons */
+.leftBtn,
+.rightBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  cursor: pointer;
+}
+
+.leftBtn {
+  left: 10px;
+}
+
+.rightBtn {
+  right: 10px;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+  #search-wrapper {
+    width: 95%;
+  }
+
+  #heading {
+    font-size: 30px;
+  }
+
+  #headng2 {
+    font-size: 16px;
+  }
+
+  .infos {
+    flex-basis: 85px;
+  }
+
+  .SmovieName {
+    font-size: 15px;
+  }
+
+  .SreleaseYear {
+    font-size: 13px;
+  }
+
+  .smin,
+  .srating {
+    font-size: 14px;
+  }
+
+  .saerchposter {
+    width: 65px;
+    height: 100px;
+  }
+
+  .movies {
+    min-height: 100px;
+  }
+
+  .movieCard {
+    width: 170px;
+  }
+
+  .poster {
+    height: 255px;
+  }
+}
